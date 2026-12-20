@@ -1,0 +1,5 @@
+# Keep the original plan bytes on every OS. The replay verifies their SHA-256.
+* -text
+*.docx binary
+*.png binary
+*.mp4 binary

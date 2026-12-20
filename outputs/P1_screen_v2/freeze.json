@@ -1,0 +1,5 @@
+{
+  "plan_sha256": "b087bc53108cb5b86ccbe80ea5607450839aec88e205ec867bb945b9f7264297",
+  "n_units": 348,
+  "purpose": "Offline consistency checks on pseudonymised texts only"
+}

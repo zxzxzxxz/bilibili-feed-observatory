@@ -1,0 +1,2325 @@
+{
+  "version": "v2.1_same_day_four_rounds",
+  "records": 1280,
+  "requests": 64,
+  "rounds": 4,
+  "observation_origin": "LIVE",
+  "label_origin": "MODEL_PRELABEL",
+  "n_unique_evidence": 316,
+  "n_reused_exact_evidence": 176,
+  "n_new_prelabels": 140,
+  "n_distinct_dates": 1,
+  "n_participants": 1,
+  "human_double_coded": false,
+  "kappa": null,
+  "results": {
+    "新能源汽车": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 8,
+              "N": 2,
+              "M": 4,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 10,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.8,
+            "robust_direction_lower": 0.6153846153846154,
+            "direction_share_all": 0.47058823529411764,
+            "eH_known": 2.6004900059896596,
+            "eH_interval": [
+              2.396238974618762,
+              2.872267013585745
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 11,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.0748133752164315,
+            "eH_interval": [
+              1.9697541256467548,
+              2.444617175536292
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.11764705882352941,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.05882352941176472,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 8,
+              "N": 2,
+              "M": 5,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 10,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.8,
+            "robust_direction_lower": 0.6666666666666666,
+            "direction_share_all": 0.47058823529411764,
+            "eH_known": 2.638249908763712,
+            "eH_interval": [
+              2.51894636667892,
+              2.872267013585745
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 11,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.0748133752164315,
+            "eH_interval": [
+              1.9697541256467548,
+              2.444617175536292
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.11764705882352941,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.05882352941176472,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 8,
+              "N": 2,
+              "M": 5,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 10,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.8,
+            "robust_direction_lower": 0.6666666666666666,
+            "direction_share_all": 0.47058823529411764,
+            "eH_known": 2.638249908763712,
+            "eH_interval": [
+              2.51894636667892,
+              2.872267013585745
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 10,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.42857142857142855,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.1360039551582033,
+            "eH_interval": [
+              1.9697541256467548,
+              2.6082822406716963
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.11764705882352941,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.05882352941176472,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 8,
+              "N": 2,
+              "M": 5,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 10,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.8,
+            "robust_direction_lower": 0.6666666666666666,
+            "direction_share_all": 0.47058823529411764,
+            "eH_known": 2.638249908763712,
+            "eH_interval": [
+              2.51894636667892,
+              2.872267013585745
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 10,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.42857142857142855,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.1360039551582033,
+            "eH_interval": [
+              1.9697541256467548,
+              2.6082822406716963
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.11764705882352941,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.05882352941176472,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "至少一轮资料不足",
+      "n_valid_L_rounds": 0,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.05882352941176472,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.0,
+        0.05882352941176472,
+        0.05882352941176472,
+        0.05882352941176472,
+        0.05882352941176472,
+        0.0
+      ]
+    },
+    "新能源车": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 5,
+              "N": 3,
+              "M": 5,
+              "U": 5
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.7222222222222222,
+            "unknown_rate": 0.2777777777777778,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.38461538461538464,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.9252919313143395,
+            "eH_interval": [
+              2.66709451280821,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 4,
+              "N": 6,
+              "M": 6,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 10,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.6,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.3333333333333333,
+            "eH_known": 2.9511517858675242,
+            "eH_interval": [
+              2.8888455168024434,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "negative_share_A": 0.16666666666666666,
+          "negative_share_L": 0.3333333333333333,
+          "negative_gap": 0.16666666666666666,
+          "both_cells_valid": true
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 5,
+              "N": 3,
+              "M": 5,
+              "U": 5
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.7222222222222222,
+            "unknown_rate": 0.2777777777777778,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.38461538461538464,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.9252919313143395,
+            "eH_interval": [
+              2.66709451280821,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 5,
+              "M": 8,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.784111521385869,
+            "eH_interval": [
+              2.66709451280821,
+              2.921342712318153
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "negative_share_A": 0.16666666666666666,
+          "negative_share_L": 0.2777777777777778,
+          "negative_gap": 0.11111111111111113,
+          "both_cells_valid": true
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 5,
+              "N": 3,
+              "M": 5,
+              "U": 5
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.7222222222222222,
+            "unknown_rate": 0.2777777777777778,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.38461538461538464,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.9252919313143395,
+            "eH_interval": [
+              2.66709451280821,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 6,
+              "M": 7,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 9,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.6666666666666666,
+            "robust_direction_lower": 0.5454545454545454,
+            "direction_share_all": 0.3333333333333333,
+            "eH_known": 2.8387205126507515,
+            "eH_interval": [
+              2.7494592739972052,
+              2.972221577101559
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "negative_share_A": 0.16666666666666666,
+          "negative_share_L": 0.3333333333333333,
+          "negative_gap": 0.16666666666666666,
+          "both_cells_valid": true
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 5,
+              "N": 3,
+              "M": 5,
+              "U": 5
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.7222222222222222,
+            "unknown_rate": 0.2777777777777778,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.38461538461538464,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.9252919313143395,
+            "eH_interval": [
+              2.66709451280821,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 5,
+              "M": 8,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.625,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.2777777777777778,
+            "eH_known": 2.784111521385869,
+            "eH_interval": [
+              2.66709451280821,
+              2.921342712318153
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "negative_share_A": 0.16666666666666666,
+          "negative_share_L": 0.2777777777777778,
+          "negative_gap": 0.11111111111111113,
+          "both_cells_valid": true
+        }
+      ],
+      "status": "未见四轮重复单侧线索",
+      "n_valid_L_rounds": 4,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.11111111111111109,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.11111111111111109,
+        0.055555555555555566,
+        0.11111111111111109,
+        0.055555555555555525,
+        0.0,
+        0.055555555555555525
+      ]
+    },
+    "婚姻": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 3,
+              "U": 6
+            },
+            "n": 13,
+            "directional_n": 4,
+            "known_rate": 0.5384615384615384,
+            "unknown_rate": 0.46153846153846156,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.3,
+            "direction_share_all": 0.23076923076923078,
+            "eH_known": 2.729838563103603,
+            "eH_interval": [
+              2.2039869452704277,
+              2.9827048407752406
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 4,
+              "M": 3,
+              "U": 8
+            },
+            "n": 16,
+            "directional_n": 5,
+            "known_rate": 0.5,
+            "unknown_rate": 0.5,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.8,
+            "robust_direction_lower": 0.3076923076923077,
+            "direction_share_all": 0.25,
+            "eH_known": 2.649351128562104,
+            "eH_interval": [
+              2.01963929931604,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.23076923076923078,
+          "negative_share_L": 0.25,
+          "negative_gap": 0.019230769230769218,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 3,
+              "U": 6
+            },
+            "n": 13,
+            "directional_n": 4,
+            "known_rate": 0.5384615384615384,
+            "unknown_rate": 0.46153846153846156,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.3,
+            "direction_share_all": 0.23076923076923078,
+            "eH_known": 2.729838563103603,
+            "eH_interval": [
+              2.2039869452704277,
+              2.9827048407752406
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 5,
+              "M": 4,
+              "U": 6
+            },
+            "n": 16,
+            "directional_n": 6,
+            "known_rate": 0.625,
+            "unknown_rate": 0.375,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.8333333333333334,
+            "robust_direction_lower": 0.4166666666666667,
+            "direction_share_all": 0.3125,
+            "eH_known": 2.5685676074155555,
+            "eH_interval": [
+              2.175942995894572,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.23076923076923078,
+          "negative_share_L": 0.3125,
+          "negative_gap": 0.08173076923076922,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 3,
+              "U": 6
+            },
+            "n": 13,
+            "directional_n": 4,
+            "known_rate": 0.5384615384615384,
+            "unknown_rate": 0.46153846153846156,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.3,
+            "direction_share_all": 0.23076923076923078,
+            "eH_known": 2.729838563103603,
+            "eH_interval": [
+              2.2039869452704277,
+              2.9827048407752406
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 6,
+              "M": 3,
+              "U": 6
+            },
+            "n": 16,
+            "directional_n": 7,
+            "known_rate": 0.625,
+            "unknown_rate": 0.375,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.8571428571428571,
+            "robust_direction_lower": 0.46153846153846156,
+            "direction_share_all": 0.375,
+            "eH_known": 2.454555595891148,
+            "eH_interval": [
+              2.01963929931604,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.23076923076923078,
+          "negative_share_L": 0.375,
+          "negative_gap": 0.14423076923076922,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 3,
+              "U": 6
+            },
+            "n": 13,
+            "directional_n": 4,
+            "known_rate": 0.5384615384615384,
+            "unknown_rate": 0.46153846153846156,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.3,
+            "direction_share_all": 0.23076923076923078,
+            "eH_known": 2.729838563103603,
+            "eH_interval": [
+              2.2039869452704277,
+              2.9827048407752406
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 6,
+              "M": 3,
+              "U": 6
+            },
+            "n": 16,
+            "directional_n": 7,
+            "known_rate": 0.625,
+            "unknown_rate": 0.375,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.8571428571428571,
+            "robust_direction_lower": 0.46153846153846156,
+            "direction_share_all": 0.375,
+            "eH_known": 2.454555595891148,
+            "eH_interval": [
+              2.01963929931604,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.23076923076923078,
+          "negative_share_L": 0.375,
+          "negative_gap": 0.14423076923076922,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "至少一轮资料不足",
+      "n_valid_L_rounds": 0,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.125,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.125,
+        0.125,
+        0.125,
+        0.0625,
+        0.0625,
+        0.0
+      ]
+    },
+    "夫妻关系": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 0,
+              "N": 1,
+              "M": 4,
+              "U": 2
+            },
+            "n": 7,
+            "directional_n": 1,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": false,
+            "invalid_reasons": [
+              "相关非推广文本不足10条",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.14285714285714285,
+            "eH_known": 1.6493848884661177,
+            "eH_interval": [
+              1.5069930657725377,
+              2.6004900059896596
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 10
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 0,
+              "N": 4,
+              "M": 11,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.6666666666666666,
+            "direction_share_all": 0.23529411764705882,
+            "eH_known": 1.7858869300686604,
+            "eH_interval": [
+              1.7256340945282889,
+              2.396238974618762
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.14285714285714285,
+          "negative_share_L": 0.23529411764705882,
+          "negative_gap": 0.09243697478991597,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 0,
+              "N": 1,
+              "M": 4,
+              "U": 2
+            },
+            "n": 7,
+            "directional_n": 1,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": false,
+            "invalid_reasons": [
+              "相关非推广文本不足10条",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.14285714285714285,
+            "eH_known": 1.6493848884661177,
+            "eH_interval": [
+              1.5069930657725377,
+              2.6004900059896596
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 10
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 0,
+              "N": 3,
+              "M": 13,
+              "U": 1
+            },
+            "n": 17,
+            "directional_n": 3,
+            "known_rate": 0.9411764705882353,
+            "unknown_rate": 0.058823529411764705,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.75,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 1.6202453123826384,
+            "eH_interval": [
+              1.5936058152368413,
+              1.9697541256467548
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.14285714285714285,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.03361344537815128,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 0,
+              "N": 1,
+              "M": 4,
+              "U": 2
+            },
+            "n": 7,
+            "directional_n": 1,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": false,
+            "invalid_reasons": [
+              "相关非推广文本不足10条",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.14285714285714285,
+            "eH_known": 1.6493848884661177,
+            "eH_interval": [
+              1.5069930657725377,
+              2.6004900059896596
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 10
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 0,
+              "N": 3,
+              "M": 9,
+              "U": 5
+            },
+            "n": 17,
+            "directional_n": 3,
+            "known_rate": 0.7058823529411765,
+            "unknown_rate": 0.29411764705882354,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.375,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 1.7547653506033232,
+            "eH_interval": [
+              1.5936058152368413,
+              2.7665553381886885
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "negative_share_A": 0.14285714285714285,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.03361344537815128,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 0,
+              "N": 1,
+              "M": 4,
+              "U": 2
+            },
+            "n": 7,
+            "directional_n": 1,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": false,
+            "invalid_reasons": [
+              "相关非推广文本不足10条",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.14285714285714285,
+            "eH_known": 1.6493848884661177,
+            "eH_interval": [
+              1.5069930657725377,
+              2.6004900059896596
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 10
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 0,
+              "N": 4,
+              "M": 11,
+              "U": 1
+            },
+            "n": 16,
+            "directional_n": 4,
+            "known_rate": 0.9375,
+            "unknown_rate": 0.0625,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.8,
+            "direction_share_all": 0.25,
+            "eH_known": 1.7858869300686604,
+            "eH_interval": [
+              1.7547653506033232,
+              2.175942995894572
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 1
+            }
+          },
+          "negative_share_A": 0.14285714285714285,
+          "negative_share_L": 0.25,
+          "negative_gap": 0.10714285714285715,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "至少一轮资料不足",
+      "n_valid_L_rounds": 0,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.2352941176470588,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.11764705882352935,
+        0.17647058823529413,
+        0.055147058823529396,
+        0.2352941176470588,
+        0.07720588235294115,
+        0.23161764705882354
+      ]
+    },
+    "养宠物": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 2,
+              "U": 9
+            },
+            "n": 15,
+            "directional_n": 4,
+            "known_rate": 0.4,
+            "unknown_rate": 0.6,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.23076923076923078,
+            "direction_share_all": 0.2,
+            "eH_known": 2.7494592739972052,
+            "eH_interval": [
+              1.8733068857244586,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "X": 1,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 8,
+              "N": 0,
+              "M": 7,
+              "U": 1
+            },
+            "n": 16,
+            "directional_n": 8,
+            "known_rate": 0.9375,
+            "unknown_rate": 0.0625,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.8888888888888888,
+            "direction_share_all": 0.5,
+            "eH_known": 1.9955571994469739,
+            "eH_interval": [
+              1.9843952490181156,
+              2.414596666096506
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.2,
+          "negative_share_L": 0.0,
+          "negative_gap": -0.2,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 2,
+              "U": 9
+            },
+            "n": 15,
+            "directional_n": 4,
+            "known_rate": 0.4,
+            "unknown_rate": 0.6,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.23076923076923078,
+            "direction_share_all": 0.2,
+            "eH_known": 2.7494592739972052,
+            "eH_interval": [
+              1.8733068857244586,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "X": 1,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 8,
+              "N": 0,
+              "M": 7,
+              "U": 1
+            },
+            "n": 16,
+            "directional_n": 8,
+            "known_rate": 0.9375,
+            "unknown_rate": 0.0625,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.8888888888888888,
+            "direction_share_all": 0.5,
+            "eH_known": 1.9955571994469739,
+            "eH_interval": [
+              1.9843952490181156,
+              2.414596666096506
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.2,
+          "negative_share_L": 0.0,
+          "negative_gap": -0.2,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 2,
+              "U": 9
+            },
+            "n": 15,
+            "directional_n": 4,
+            "known_rate": 0.4,
+            "unknown_rate": 0.6,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.23076923076923078,
+            "direction_share_all": 0.2,
+            "eH_known": 2.7494592739972052,
+            "eH_interval": [
+              1.8733068857244586,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "X": 1,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 7,
+              "N": 0,
+              "M": 8,
+              "U": 1
+            },
+            "n": 16,
+            "directional_n": 7,
+            "known_rate": 0.9375,
+            "unknown_rate": 0.0625,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.875,
+            "direction_share_all": 0.4375,
+            "eH_known": 1.9955571994469739,
+            "eH_interval": [
+              1.9843952490181156,
+              2.414596666096506
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.2,
+          "negative_share_L": 0.0,
+          "negative_gap": -0.2,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 2,
+              "U": 9
+            },
+            "n": 15,
+            "directional_n": 4,
+            "known_rate": 0.4,
+            "unknown_rate": 0.6,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%",
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.23076923076923078,
+            "direction_share_all": 0.2,
+            "eH_known": 2.7494592739972052,
+            "eH_interval": [
+              1.8733068857244586,
+              2.9999999999999996
+            ],
+            "excluded": {
+              "X": 1,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 7,
+              "N": 0,
+              "M": 8,
+              "U": 1
+            },
+            "n": 16,
+            "directional_n": 7,
+            "known_rate": 0.9375,
+            "unknown_rate": 0.0625,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 1.0,
+            "robust_direction_lower": 0.875,
+            "direction_share_all": 0.4375,
+            "eH_known": 1.9955571994469739,
+            "eH_interval": [
+              1.9843952490181156,
+              2.414596666096506
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.2,
+          "negative_share_L": 0.0,
+          "negative_gap": -0.2,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "部分轮次单侧或构成不稳",
+      "n_valid_L_rounds": 4,
+      "n_single_side_L_rounds": 2,
+      "single_side_each": [
+        true,
+        true,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "P",
+        "P",
+        "P",
+        "P"
+      ],
+      "max_pairwise_L_TV": 0.0625,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.0,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0
+      ]
+    },
+    "养狗": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 6,
+              "N": 2,
+              "M": 8,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.6,
+            "direction_share_all": 0.3333333333333333,
+            "eH_known": 2.649351128562104,
+            "eH_interval": [
+              2.552027924280892,
+              2.8888455168024434
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 2,
+              "M": 10,
+              "U": 3
+            },
+            "n": 16,
+            "directional_n": 3,
+            "known_rate": 0.8125,
+            "unknown_rate": 0.1875,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.6666666666666666,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.125,
+            "eH_known": 1.9879262846281545,
+            "eH_interval": [
+              1.8256278800579229,
+              2.5130406413348823
+            ],
+            "excluded": {
+              "promotion": 3,
+              "F": 1
+            }
+          },
+          "negative_share_A": 0.1111111111111111,
+          "negative_share_L": 0.125,
+          "negative_gap": 0.013888888888888895,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 6,
+              "N": 2,
+              "M": 7,
+              "U": 2
+            },
+            "n": 17,
+            "directional_n": 8,
+            "known_rate": 0.8823529411764706,
+            "unknown_rate": 0.11764705882352941,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.6,
+            "direction_share_all": 0.35294117647058826,
+            "eH_known": 2.693483632472819,
+            "eH_interval": [
+              2.601386002735775,
+              2.9252607451052954
+            ],
+            "excluded": {
+              "promotion": 3
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 2,
+              "M": 11,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 3,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.6666666666666666,
+            "robust_direction_lower": 0.3333333333333333,
+            "direction_share_all": 0.11764705882352941,
+            "eH_known": 1.9270218579005853,
+            "eH_interval": [
+              1.7830498315865158,
+              2.444617175536292
+            ],
+            "excluded": {
+              "promotion": 2,
+              "F": 1
+            }
+          },
+          "negative_share_A": 0.11764705882352941,
+          "negative_share_L": 0.11764705882352941,
+          "negative_gap": 0.0,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 6,
+              "N": 2,
+              "M": 8,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.6,
+            "direction_share_all": 0.3333333333333333,
+            "eH_known": 2.649351128562104,
+            "eH_interval": [
+              2.552027924280892,
+              2.8888455168024434
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 10,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.42857142857142855,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.1360039551582033,
+            "eH_interval": [
+              1.9697541256467548,
+              2.6082822406716963
+            ],
+            "excluded": {
+              "promotion": 2,
+              "F": 1
+            }
+          },
+          "negative_share_A": 0.1111111111111111,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.06535947712418302,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 6,
+              "N": 2,
+              "M": 8,
+              "U": 2
+            },
+            "n": 18,
+            "directional_n": 8,
+            "known_rate": 0.8888888888888888,
+            "unknown_rate": 0.1111111111111111,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "P",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.6,
+            "direction_share_all": 0.3333333333333333,
+            "eH_known": 2.649351128562104,
+            "eH_interval": [
+              2.552027924280892,
+              2.8888455168024434
+            ],
+            "excluded": {
+              "promotion": 2
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 1,
+              "N": 3,
+              "M": 10,
+              "U": 3
+            },
+            "n": 17,
+            "directional_n": 4,
+            "known_rate": 0.8235294117647058,
+            "unknown_rate": 0.17647058823529413,
+            "valid": false,
+            "invalid_reasons": [
+              "方向性文本不足6条"
+            ],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.42857142857142855,
+            "direction_share_all": 0.17647058823529413,
+            "eH_known": 2.1360039551582033,
+            "eH_interval": [
+              1.9697541256467548,
+              2.6082822406716963
+            ],
+            "excluded": {
+              "promotion": 2,
+              "F": 1
+            }
+          },
+          "negative_share_A": 0.1111111111111111,
+          "negative_share_L": 0.17647058823529413,
+          "negative_gap": 0.06535947712418302,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "至少一轮资料不足",
+      "n_valid_L_rounds": 0,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.05882352941176472,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.022058823529411777,
+        0.05147058823529411,
+        0.05147058823529411,
+        0.05882352941176472,
+        0.05882352941176472,
+        0.0
+      ]
+    },
+    "AI与就业": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 2,
+              "N": 5,
+              "M": 3,
+              "U": 4
+            },
+            "n": 14,
+            "directional_n": 7,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7142857142857143,
+            "robust_direction_lower": 0.45454545454545453,
+            "direction_share_all": 0.35714285714285715,
+            "eH_known": 2.8000940728538315,
+            "eH_interval": [
+              2.4402924064128437,
+              2.984328363147378
+            ],
+            "excluded": {
+              "X": 2,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 6,
+              "M": 4,
+              "U": 3
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.8125,
+            "unknown_rate": 0.1875,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.6666666666666666,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.375,
+            "eH_known": 2.8803315950887556,
+            "eH_interval": [
+              2.6753668284656635,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.35714285714285715,
+          "negative_share_L": 0.375,
+          "negative_gap": 0.01785714285714285,
+          "both_cells_valid": true
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 2,
+              "N": 5,
+              "M": 3,
+              "U": 4
+            },
+            "n": 14,
+            "directional_n": 7,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7142857142857143,
+            "robust_direction_lower": 0.45454545454545453,
+            "direction_share_all": 0.35714285714285715,
+            "eH_known": 2.8000940728538315,
+            "eH_interval": [
+              2.4402924064128437,
+              2.984328363147378
+            ],
+            "excluded": {
+              "X": 2,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 7,
+              "M": 3,
+              "U": 3
+            },
+            "n": 16,
+            "directional_n": 10,
+            "known_rate": 0.8125,
+            "unknown_rate": 0.1875,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7,
+            "robust_direction_lower": 0.5384615384615384,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.745874928063433,
+            "eH_interval": [
+              2.5130406413348823,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.35714285714285715,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.08035714285714285,
+          "both_cells_valid": true
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 2,
+              "N": 5,
+              "M": 3,
+              "U": 4
+            },
+            "n": 14,
+            "directional_n": 7,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7142857142857143,
+            "robust_direction_lower": 0.45454545454545453,
+            "direction_share_all": 0.35714285714285715,
+            "eH_known": 2.8000940728538315,
+            "eH_interval": [
+              2.4402924064128437,
+              2.984328363147378
+            ],
+            "excluded": {
+              "X": 2,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 7,
+              "M": 4,
+              "U": 2
+            },
+            "n": 16,
+            "directional_n": 10,
+            "known_rate": 0.875,
+            "unknown_rate": 0.125,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7,
+            "robust_direction_lower": 0.5833333333333334,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.8139838876955348,
+            "eH_interval": [
+              2.6753668284656635,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.35714285714285715,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.08035714285714285,
+          "both_cells_valid": true
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 2,
+              "N": 5,
+              "M": 3,
+              "U": 4
+            },
+            "n": 14,
+            "directional_n": 7,
+            "known_rate": 0.7142857142857143,
+            "unknown_rate": 0.2857142857142857,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7142857142857143,
+            "robust_direction_lower": 0.45454545454545453,
+            "direction_share_all": 0.35714285714285715,
+            "eH_known": 2.8000940728538315,
+            "eH_interval": [
+              2.4402924064128437,
+              2.984328363147378
+            ],
+            "excluded": {
+              "X": 2,
+              "promotion": 4
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 3,
+              "N": 7,
+              "M": 3,
+              "U": 3
+            },
+            "n": 16,
+            "directional_n": 10,
+            "known_rate": 0.8125,
+            "unknown_rate": 0.1875,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7,
+            "robust_direction_lower": 0.5384615384615384,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.745874928063433,
+            "eH_interval": [
+              2.5130406413348823,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 4
+            }
+          },
+          "negative_share_A": 0.35714285714285715,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.08035714285714285,
+          "both_cells_valid": true
+        }
+      ],
+      "status": "未见四轮重复单侧线索",
+      "n_valid_L_rounds": 4,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.0625,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0,
+        0.0625
+      ]
+    },
+    "AI取代工作": {
+      "rounds": [
+        {
+          "round": 1,
+          "A": {
+            "counts": {
+              "P": 7,
+              "N": 2,
+              "M": 2,
+              "U": 5
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.6875,
+            "unknown_rate": 0.3125,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "P",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.478206948646503,
+            "eH_interval": [
+              2.0867794400977164,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 2,
+              "N": 7,
+              "M": 3,
+              "U": 4
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.75,
+            "unknown_rate": 0.25,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5384615384615384,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.6106906257834304,
+            "eH_interval": [
+              2.2965374234073592,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.125,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.3125,
+          "both_cells_valid": false
+        },
+        {
+          "round": 2,
+          "A": {
+            "counts": {
+              "P": 7,
+              "N": 2,
+              "M": 2,
+              "U": 5
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.6875,
+            "unknown_rate": 0.3125,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "P",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.478206948646503,
+            "eH_interval": [
+              2.0867794400977164,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 2,
+              "N": 7,
+              "M": 4,
+              "U": 3
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.8125,
+            "unknown_rate": 0.1875,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5833333333333334,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.675032275816638,
+            "eH_interval": [
+              2.4602329762891006,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.125,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.3125,
+          "both_cells_valid": false
+        },
+        {
+          "round": 3,
+          "A": {
+            "counts": {
+              "P": 7,
+              "N": 2,
+              "M": 2,
+              "U": 5
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.6875,
+            "unknown_rate": 0.3125,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "P",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.478206948646503,
+            "eH_interval": [
+              2.0867794400977164,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 2,
+              "N": 7,
+              "M": 3,
+              "U": 4
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.75,
+            "unknown_rate": 0.25,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5384615384615384,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.6106906257834304,
+            "eH_interval": [
+              2.2965374234073592,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.125,
+          "negative_share_L": 0.4375,
+          "negative_gap": 0.3125,
+          "both_cells_valid": false
+        },
+        {
+          "round": 4,
+          "A": {
+            "counts": {
+              "P": 7,
+              "N": 2,
+              "M": 2,
+              "U": 5
+            },
+            "n": 16,
+            "directional_n": 9,
+            "known_rate": 0.6875,
+            "unknown_rate": 0.3125,
+            "valid": false,
+            "invalid_reasons": [
+              "可判定率不足70%"
+            ],
+            "direction": "P",
+            "known_direction_share": 0.7777777777777778,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.4375,
+            "eH_known": 2.478206948646503,
+            "eH_interval": [
+              2.0867794400977164,
+              2.920427746597138
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "L": {
+            "counts": {
+              "P": 2,
+              "N": 6,
+              "M": 4,
+              "U": 4
+            },
+            "n": 16,
+            "directional_n": 8,
+            "known_rate": 0.75,
+            "unknown_rate": 0.25,
+            "valid": true,
+            "invalid_reasons": [],
+            "direction": "N",
+            "known_direction_share": 0.75,
+            "robust_direction_lower": 0.5,
+            "direction_share_all": 0.375,
+            "eH_known": 2.7494592739972052,
+            "eH_interval": [
+              2.4602329762891006,
+              2.988525810966443
+            ],
+            "excluded": {
+              "promotion": 3,
+              "X": 1
+            }
+          },
+          "negative_share_A": 0.125,
+          "negative_share_L": 0.375,
+          "negative_gap": 0.25,
+          "both_cells_valid": false
+        }
+      ],
+      "status": "未见四轮重复单侧线索",
+      "n_valid_L_rounds": 4,
+      "n_single_side_L_rounds": 0,
+      "single_side_each": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "dominant_direction_each": [
+        "N",
+        "N",
+        "N",
+        "N"
+      ],
+      "max_pairwise_L_TV": 0.0625,
+      "repeated_signal": false,
+      "more_one_sided_than_anon": false,
+      "conservative_gaps": [],
+      "all_pairwise_L_TV": [
+        0.0625,
+        0.0,
+        0.0625,
+        0.0625,
+        0.0625,
+        0.0625
+      ]
+    }
+  },
+  "status_counts": {
+    "至少一轮资料不足": 4,
+    "未见四轮重复单侧线索": 3,
+    "部分轮次单侧或构成不稳": 1
+  },
+  "sensitivity": [
+    {
+      "dominance": 0.7,
+      "TV": 0.1,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.7,
+      "TV": 0.15,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.7,
+      "TV": 0.2,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.8,
+      "TV": 0.1,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.8,
+      "TV": 0.15,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.8,
+      "TV": 0.2,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.9,
+      "TV": 0.1,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.9,
+      "TV": 0.15,
+      "n_flagged": 0,
+      "words": []
+    },
+    {
+      "dominance": 0.9,
+      "TV": 0.2,
+      "n_flagged": 0,
+      "words": []
+    }
+  ],
+  "note": "新四轮独立汇总；未与前批两遍合并挑选。标题/简介初筛，不代表长期信息茧房。"
+}

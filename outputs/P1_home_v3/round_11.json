@@ -1,0 +1,10 @@
+{
+  "seq": 11,
+  "scheduled": "2026-12-20T15:30:51+08:00",
+  "origin": "LIVE_HOME",
+  "arms": {},
+  "verified": false,
+  "order": "AL",
+  "error": "URLError",
+  "handoff_transform": "Pseudonymous keys; title = unordered opaque bigram tokens, never interpret as words."
+}
